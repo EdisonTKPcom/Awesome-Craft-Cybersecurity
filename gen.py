@@ -18,8 +18,8 @@ for r in csv.reader((ROOT / "stats.tsv").open(), delimiter="\t"):
     }
 
 LICNAME = {"NOASSERTION": "Custom", "none": "None", "OTHER": "Custom"}
-AS = "2026-11-17"
-ACTIVE_SINCE = "2026-10-18"
+AS = "2026-11-26"
+ACTIVE_SINCE = "2026-10-27"
 
 RELATED_ALL = [
     ("Awesome Craft", "Awesome-Craft", "A curated list of open-source, self-hostable alternatives to popular SaaS tools."),
@@ -67,7 +67,7 @@ LEAD = (
     "analysis, threat intelligence, and testing of LLM applications. Offensive tools in this "
     "list are for authorized testing only: use them only on systems you own or have explicit "
     "permission to test. Autonomous security-testing agents such as PentAGI are listed in "
-    "Awesome Craft Agents, not here. Every GitHub entry below was checked on 2026-11-17. "
+    "Awesome Craft Agents, not here. Every GitHub entry below was checked on 2026-11-26. "
     "Check each project's licence before you use it. Some projects use a custom or source-available "
     "licence rather than an OSI licence, some mix licences in one tree, and some have a paid "
     "edition alongside the open-source code; those cases are flagged in the entry text."
@@ -75,8 +75,8 @@ LEAD = (
 LICENCE_NOTE = (
     "Read each project licence before you use it. Some tools use a custom or source-available "
     "licence rather than an OSI licence, including the Nmap Public Source License, the WPScan "
-    "Public Source License, Elastic License 2.0, the Volatility Software License and the "
-    "Detection Rule License. Mixed-licence repositories and open-core projects with a paid "
+    "Public Source License, Elastic License 2.0, the Volatility Software License, the "
+    "Detection Rule License and the Llama Community License. Mixed-licence repositories and open-core projects with a paid "
     "edition are also flagged in the entry text."
 )
 
@@ -203,6 +203,11 @@ C = [
                 "Lightweight static analysis tool for many languages, used to find bug variants with patterns that look like source code. The repository is licensed under LGPL 2.1.",
             ),
             (
+                "Syft",
+                "anchore/syft",
+                "CLI tool and Go library for generating a Software Bill of Materials from container images, filesystems and archives, with output formats including CycloneDX, SPDX and Syft JSON. It is designed to work with the Grype vulnerability scanner.",
+            ),
+            (
                 "Trivy",
                 "aquasecurity/trivy",
                 "Security scanner for container images, filesystems, Git repositories, virtual machine images and Kubernetes, covering vulnerabilities, misconfigurations, secrets, licences and SBOMs.",
@@ -291,6 +296,11 @@ C = [
         None,
         [
             (
+                "Cedar",
+                "cedar-policy/cedar",
+                "Implementation of the Cedar policy language for writing and enforcing authorization policies in applications, including the cedar-policy crate, a CLI and a language server.",
+            ),
+            (
                 "Checkov",
                 "bridgecrewio/checkov",
                 "Static analysis tool for finding misconfigurations and vulnerabilities at build time in infrastructure as code, container images and open-source packages.",
@@ -304,6 +314,21 @@ C = [
                 "kube-bench",
                 "aquasecurity/kube-bench",
                 "Checker that tests whether a Kubernetes cluster is deployed according to security best practices in the CIS Kubernetes Benchmark.",
+            ),
+            (
+                "Kyverno",
+                "kyverno/kyverno",
+                "Kubernetes-native policy engine for platform engineering teams that validates, mutates, generates and cleans up resources using admission controls and background scans, and can verify container image signatures.",
+            ),
+            (
+                "Open Policy Agent",
+                "open-policy-agent/opa",
+                "Open-source, general-purpose policy engine that enables unified, context-aware policy enforcement across the stack. It is a CNCF graduated project.",
+            ),
+            (
+                "OpenFGA",
+                "openfga/openfga",
+                "High-performance authorization and permission engine inspired by Google Zanzibar, with HTTP and gRPC APIs and optional storage backends including PostgreSQL and MySQL.",
             ),
             (
                 "Pacu",
@@ -399,14 +424,49 @@ C = [
         None,
         [
             (
+                "DeepTeam",
+                "confident-ai/deepteam",
+                "Open-source red teaming framework for LLM systems that simulates attacks such as jailbreaking, prompt injection and multi-turn exploitation to uncover vulnerabilities in agents, RAG pipelines and chatbots. The README says the project has moved into the deepeval.red_team module of DeepEval and that this package will be deprecated on 30 January 2027. Use only on systems you own or have permission to test.",
+            ),
+            (
                 "garak",
                 "NVIDIA/garak",
-                "LLM vulnerability scanner. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents.",
+                "LLM vulnerability scanner. Use only on systems you own or have permission to test. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents.",
             ),
             (
                 "Giskard",
                 "Giskard-AI/giskard-oss",
-                "Open-source evaluation, red-teaming and test-generation library for LLM agents, including a vulnerability scanner and RAG evaluation in giskard-scan. The repository was previously published as giskard-ai/giskard. The README says Giskard v2 remains available but is no longer actively maintained.",
+                "Open-source evaluation, red-teaming and test-generation library for LLM agents, including a vulnerability scanner and RAG evaluation in giskard-scan. The repository was previously published as giskard-ai/giskard. The README says Giskard v2 remains available but is no longer actively maintained. Use only on systems you own or have permission to test.",
+            ),
+            (
+                "Guardrails AI",
+                "guardrails-ai/guardrails",
+                "Python framework that runs input and output guards in an application to detect, quantify and mitigate specific types of risks, and that can also generate structured data from LLMs.",
+            ),
+            (
+                "Langfuse",
+                "langfuse/langfuse",
+                "Open-source AI engineering platform for agent evaluations and observability, including tracing, prompt management and cost tracking. It can be self-hosted or used as Langfuse Cloud. The core is MIT-licensed; content under the ee directories uses a separate commercial Enterprise license, so this is an open-core project.",
+            ),
+            (
+                "LlamaFirewall",
+                "meta-llama/PurpleLlama",
+                "Framework in Meta's PurpleLlama repository for detecting and mitigating AI-centric security risks across LLM chat and multi-step agent operations, with scanners for prompt injection, alignment, generated code and custom regex filters. The LlamaFirewall directory is licensed under MIT. The repository root uses the Llama 3.2 Community License, which is not an OSI licence, and Prompt Guard 2 model files in the same tree use the Llama 4 Community License, which is also not an OSI licence.",
+            ),
+            (
+                "Model Signing",
+                "sigstore/model-transparency",
+                "Sigstore project, developed with the Open Source Security Foundation, for signing and verifying machine-learning models so a downloaded version can be checked against a trusted identity. The licence file is Apache 2.0.",
+            ),
+            (
+                "ModelAudit",
+                "promptfoo/modelaudit",
+                "Static security scanner for AI and ML model files that detects malicious code, potential backdoor indicators and vulnerabilities without loading or executing the model.",
+            ),
+            (
+                "ModelScan",
+                "protectai/modelscan",
+                "Open-source scanner from Protect AI that looks for unsafe code in serialized machine-learning models. It supports H5, Pickle and SavedModel formats used with PyTorch, TensorFlow, Keras, scikit-learn and XGBoost.",
             ),
             (
                 "NeMo Guardrails",
@@ -414,14 +474,39 @@ C = [
                 "Open-source toolkit for adding programmable guardrails to LLM-based conversational applications. The repository was previously published as NVIDIA/NeMo-Guardrails. The licence file is Apache 2.0.",
             ),
             (
+                "OpenTelemetry GenAI conventions",
+                "open-telemetry/semantic-conventions-genai",
+                "Semantic conventions for generative AI, including spans, metrics and events for GenAI clients, MCP and provider-specific conventions. The repository extends the core OpenTelemetry Semantic Conventions.",
+            ),
+            (
+                "Phoenix",
+                "Arize-ai/phoenix",
+                "AI observability platform for tracing, evaluation, datasets and prompt experimentation. The README says the software is licensed under the Elastic License 2.0, which is not an OSI licence. Arize also offers a managed Arize AX product.",
+            ),
+            (
+                "PickleScan",
+                "mmaitre314/picklescan",
+                "Security scanner that detects Python Pickle files performing suspicious actions, such as calling eval.",
+            ),
+            (
+                "PIGuard",
+                "leolee99/PIGuard",
+                "Official implementation of the ACL 2025 paper on a prompt-injection guardrail that aims to reduce over-defense on benign inputs. The repository's last public push was on 4 December 2025.",
+            ),
+            (
+                "Presidio",
+                "data-privacy-stack/presidio",
+                "Context-aware PII identification and anonymization SDK for text, images and structured data, with predefined or custom recognizers. The project has moved from microsoft/presidio to a community-governed repository under Data Privacy Stack. The licence is MIT.",
+            ),
+            (
                 "promptfoo",
                 "promptfoo/promptfoo",
-                "Tool for testing prompts, agents and RAG systems, including red teaming and vulnerability scanning for AI applications, with command-line and CI/CD integration.",
+                "Tool for testing prompts, agents and RAG systems, including red teaming and vulnerability scanning for AI applications, with command-line and CI/CD integration. Use only on systems you own or have permission to test.",
             ),
             (
                 "PyRIT",
                 "microsoft/PyRIT",
-                "Open-source AI red-teaming toolkit from Microsoft for testing generative AI systems with automated scans, adaptive multi-turn attacks and a web UI. The repository was previously published as Azure/PyRIT, which is now archived.",
+                "Open-source AI red-teaming toolkit from Microsoft for testing generative AI systems with automated scans, adaptive multi-turn attacks and a web UI. The repository was previously published as Azure/PyRIT, which is now archived. Use only on systems you own or have permission to test.",
             ),
         ],
     ),
@@ -433,10 +518,10 @@ INTRO = {
     "Vulnerability, dependency and secrets scanning": "Scanners for known vulnerabilities in containers, filesystems and application dependencies, plus tools that detect leaked secrets in source code and Git history.\n",
     "SIEM, detection and response": "Open-source platforms and rule formats for logging, detection, endpoint collection and incident response. Some entries use a source-available or mixed licence, and those cases are flagged in the entry text.\n",
     "Network monitoring and IDS": "Packet capture, traffic analysis and intrusion detection or prevention engines.\n",
-    "Cloud and container security": "Posture scanning, runtime detection and Kubernetes benchmark checks, plus an AWS exploitation framework for authorized testing.\n",
+    "Cloud and container security": "Posture scanning, runtime detection and Kubernetes benchmark checks, policy and authorization engines, plus an AWS exploitation framework for authorized testing.\n",
     "Forensics and malware analysis": "Memory and disk forensics, reverse engineering frameworks, pattern matching for malware, and a browser-based data encoding workbench. Some entries use a custom or mixed licence, and those cases are flagged in the entry text.\n",
     "Threat intelligence": "Platforms for collecting, sharing and operationalising threat intelligence, plus an automated adversary-emulation framework.\n",
-    "AI security": "Scanners, red-teaming toolkits, evaluation libraries and guardrail frameworks for LLM and agent applications. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents.\n",
+    "AI security": "Scanners, red-teaming toolkits, evaluation libraries, guardrail frameworks, model-file scanners and observability tools for LLM and agent applications. Red-teaming tools in this section are for authorized testing only. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents. General policy engines such as Open Policy Agent, Cedar, OpenFGA and Kyverno are listed under Cloud and container security, and SBOM tools such as Syft are listed under Vulnerability, dependency and secrets scanning.\n",
 }
 
 RELATED = [item for item in RELATED_ALL if item[1] != SLUG]

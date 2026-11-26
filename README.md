@@ -6,15 +6,15 @@
 
 <img src="assets/craft-cybersecurity.svg" alt="Pixel-art workshop with a shield cabinet, a packet scope and a lock-and-log board on a workbench, labelled CRAFT CYBER" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-58-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-75-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-9-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-877.3k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-1.00M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Cybersecurity?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Cybersecurity/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Cybersecurity?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Cybersecurity/commits/main)
 
 </div>
 
-Open-source tools can now cover a large part of a security workflow: recon and scanning, web application testing, vulnerability and secrets scanning, SIEM and detection, network monitoring and intrusion detection, cloud and container security, forensics and malware analysis, threat intelligence, and testing of LLM applications. Offensive tools in this list are for authorized testing only: use them only on systems you own or have explicit permission to test. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents, not here. Every GitHub entry below was checked on 2026-11-17. Check each project's licence before you use it. Some projects use a custom or source-available licence rather than an OSI licence, some mix licences in one tree, and some have a paid edition alongside the open-source code; those cases are flagged in the entry text.
+Open-source tools can now cover a large part of a security workflow: recon and scanning, web application testing, vulnerability and secrets scanning, SIEM and detection, network monitoring and intrusion detection, cloud and container security, forensics and malware analysis, threat intelligence, and testing of LLM applications. Offensive tools in this list are for authorized testing only: use them only on systems you own or have explicit permission to test. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents, not here. Every GitHub entry below was checked on 2026-11-26. Check each project's licence before you use it. Some projects use a custom or source-available licence rather than an OSI licence, some mix licences in one tree, and some have a paid edition alongside the open-source code; those cases are flagged in the entry text.
 
 ## Contents
 
@@ -41,11 +41,11 @@ Open-source tools can now cover a large part of a security workflow: recon and s
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">58</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">75</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">9</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">877.3k</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">122.5k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">47/58</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">1.00M</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">138.6k</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">60/74</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">11</span></h2>languages</td>
 </tr>
 </table>
@@ -63,11 +63,11 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 
 **Sources and method**
 
-- Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-17. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
-- Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-17. Existence of every GitHub URL was checked with `git ls-remote`.
-- Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-17. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">877.3k</span>) and combined forks (<span class="ev-est">122.5k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (58 of 58 entries for stars, 58 of 58 for forks).
-- Pushed in the last 30 days (<span class="ev-est">47/58</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-18. The denominator is the number of entries for which a date was counted.
+- Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-26. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
+- Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-26. Existence of every GitHub URL was checked with `git ls-remote`.
+- Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-26. Repositories with no detectable language are omitted from the language count.
+- Combined stars (<span class="ev-est">1.00M</span>) and combined forks (<span class="ev-est">138.6k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (75 of 75 entries for stars, 75 of 75 for forks).
+- Pushed in the last 30 days (<span class="ev-est">60/74</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-27. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -76,16 +76,16 @@ Star counts in this table are FACT values from the snapshot. The bars are only a
 
 <table>
 <tr><th>Rank</th><th>Project</th><th>Kind</th><th align="right">Stars</th><th></th></tr>
-<tr><td align="center">🥇</td><td><b>Ghidra</b></td><td>Forensics and malware analysis</td><td align="right"><span class="ev-fact">100.4k</span></td><td><code>████████████████████</code></td></tr>
-<tr><td align="center">🥈</td><td><b>Metasploit Framework</b></td><td>Recon and scanning</td><td align="right"><span class="ev-fact">39.6k</span></td><td><code>████████</code></td></tr>
-<tr><td align="center">🥉</td><td><b>Trivy</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">39.4k</span></td><td><code>████████</code></td></tr>
-<tr><td align="center">4</td><td><b>sqlmap</b></td><td>Web app testing</td><td align="right"><span class="ev-fact">39.0k</span></td><td><code>████████</code></td></tr>
-<tr><td align="center">5</td><td><b>CyberChef</b></td><td>Forensics and malware analysis</td><td align="right"><span class="ev-fact">36.4k</span></td><td><code>███████</code></td></tr>
-<tr><td align="center">6</td><td><b>Nuclei</b></td><td>Recon and scanning</td><td align="right"><span class="ev-fact">33.0k</span></td><td><code>███████</code></td></tr>
-<tr><td align="center">7</td><td><b>Gitleaks</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">31.1k</span></td><td><code>██████</code></td></tr>
-<tr><td align="center">8</td><td><b>TruffleHog</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">29.4k</span></td><td><code>██████</code></td></tr>
-<tr><td align="center">9</td><td><b>promptfoo</b></td><td>AI security</td><td align="right"><span class="ev-fact">27.3k</span></td><td><code>█████</code></td></tr>
-<tr><td align="center">10</td><td><b>Masscan</b></td><td>Recon and scanning</td><td align="right"><span class="ev-fact">26.2k</span></td><td><code>█████</code></td></tr>
+<tr><td align="center">🥇</td><td><b>Ghidra</b></td><td>Forensics and malware analysis</td><td align="right"><span class="ev-fact">101.4k</span></td><td><code>████████████████████</code></td></tr>
+<tr><td align="center">🥈</td><td><b>Trivy</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">39.8k</span></td><td><code>████████</code></td></tr>
+<tr><td align="center">🥉</td><td><b>Metasploit Framework</b></td><td>Recon and scanning</td><td align="right"><span class="ev-fact">39.7k</span></td><td><code>████████</code></td></tr>
+<tr><td align="center">4</td><td><b>sqlmap</b></td><td>Web app testing</td><td align="right"><span class="ev-fact">39.1k</span></td><td><code>████████</code></td></tr>
+<tr><td align="center">5</td><td><b>Langfuse</b></td><td>AI security</td><td align="right"><span class="ev-fact">37.9k</span></td><td><code>███████</code></td></tr>
+<tr><td align="center">6</td><td><b>CyberChef</b></td><td>Forensics and malware analysis</td><td align="right"><span class="ev-fact">36.5k</span></td><td><code>███████</code></td></tr>
+<tr><td align="center">7</td><td><b>Nuclei</b></td><td>Recon and scanning</td><td align="right"><span class="ev-fact">33.3k</span></td><td><code>███████</code></td></tr>
+<tr><td align="center">8</td><td><b>Gitleaks</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">31.4k</span></td><td><code>██████</code></td></tr>
+<tr><td align="center">9</td><td><b>TruffleHog</b></td><td>Vulnerability, dependency and secrets scanning</td><td align="right"><span class="ev-fact">29.7k</span></td><td><code>██████</code></td></tr>
+<tr><td align="center">10</td><td><b>promptfoo</b></td><td>AI security</td><td align="right"><span class="ev-fact">27.7k</span></td><td><code>█████</code></td></tr>
 </table>
 
 
@@ -96,22 +96,22 @@ These category totals are ESTIMATE sums of the per-repository FACT star counts.
 ```mermaid
 pie showData
     title Combined GitHub stars by category
-    "Recon and scanning" : 170008
-    "Web app testing" : 122478
-    "Vulnerability, dependency and secrets scanning" : 155004
-    "SIEM, detection and response" : 64174
-    "Network monitoring and IDS" : 39703
-    "Cloud and container security" : 52339
-    "Forensics and malware analysis" : 186426
-    "Threat intelligence" : 31455
-    "AI security" : 55751
+    "Recon and scanning" : 170706
+    "Web app testing" : 122787
+    "Vulnerability, dependency and secrets scanning" : 166252
+    "SIEM, detection and response" : 64467
+    "Network monitoring and IDS" : 39871
+    "Cloud and container security" : 81510
+    "Forensics and malware analysis" : 187739
+    "Threat intelligence" : 31602
+    "AI security" : 136452
 ```
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-22-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-9-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-9-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-5-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-5-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-4-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-2-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![Elastic-2.0](https://img.shields.io/badge/Elastic--2.0-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-30-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-21-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-13-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-4-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-2-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-1-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-1-64748b?style=flat-square) ![not specified](https://img.shields.io/badge/not%20specified-1-64748b?style=flat-square)
 
-These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it. Some tools use a custom or source-available licence rather than an OSI licence, including the Nmap Public Source License, the WPScan Public Source License, Elastic License 2.0, the Volatility Software License and the Detection Rule License. Mixed-licence repositories and open-core projects with a paid edition are also flagged in the entry text.
+These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it. Some tools use a custom or source-available licence rather than an OSI licence, including the Nmap Public Source License, the WPScan Public Source License, Elastic License 2.0, the Volatility Software License, the Detection Rule License and the Llama Community License. Mixed-licence repositories and open-core projects with a paid edition are also flagged in the entry text.
 
 ## Recon and scanning
 
@@ -148,6 +148,7 @@ Scanners for known vulnerabilities in containers, filesystems and application de
 - [OSV-Scanner](https://github.com/google/osv-scanner) - Vulnerability scanner written in Go that uses vulnerability data from osv.dev. ![Stars](https://img.shields.io/github/stars/google/osv-scanner?style=flat-square&label=%E2%AD%90)
 - [OWASP Dependency-Check](https://github.com/dependency-check/DependencyCheck) - Software composition analysis utility that detects publicly disclosed vulnerabilities in application dependencies. The repository was previously published as jeremylong/DependencyCheck, which is now archived. ![Stars](https://img.shields.io/github/stars/dependency-check/DependencyCheck?style=flat-square&label=%E2%AD%90)
 - [Semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis tool for many languages, used to find bug variants with patterns that look like source code. The repository is licensed under LGPL 2.1. ![Stars](https://img.shields.io/github/stars/semgrep/semgrep?style=flat-square&label=%E2%AD%90)
+- [Syft](https://github.com/anchore/syft) - CLI tool and Go library for generating a Software Bill of Materials from container images, filesystems and archives, with output formats including CycloneDX, SPDX and Syft JSON. It is designed to work with the Grype vulnerability scanner. ![Stars](https://img.shields.io/github/stars/anchore/syft?style=flat-square&label=%E2%AD%90)
 - [Trivy](https://github.com/aquasecurity/trivy) - Security scanner for container images, filesystems, Git repositories, virtual machine images and Kubernetes, covering vulnerabilities, misconfigurations, secrets, licences and SBOMs. ![Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=flat-square&label=%E2%AD%90)
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Tool for finding, verifying and analysing leaked credentials. The open-source project is licensed under AGPL-3.0. The README also describes a paid TruffleHog Enterprise product. ![Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=flat-square&label=%E2%AD%90)
 
@@ -175,11 +176,15 @@ Packet capture, traffic analysis and intrusion detection or prevention engines.
 
 ## Cloud and container security
 
-Posture scanning, runtime detection and Kubernetes benchmark checks, plus an AWS exploitation framework for authorized testing.
+Posture scanning, runtime detection and Kubernetes benchmark checks, policy and authorization engines, plus an AWS exploitation framework for authorized testing.
 
+- [Cedar](https://github.com/cedar-policy/cedar) - Implementation of the Cedar policy language for writing and enforcing authorization policies in applications, including the cedar-policy crate, a CLI and a language server. ![Stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=flat-square&label=%E2%AD%90)
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis tool for finding misconfigurations and vulnerabilities at build time in infrastructure as code, container images and open-source packages. ![Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=flat-square&label=%E2%AD%90)
 - [Falco](https://github.com/falcosecurity/falco) - Cloud-native runtime security tool for Linux that detects and alerts on abnormal behaviour and potential threats in real time, using kernel events such as syscalls and optional Kubernetes metadata. It is a CNCF graduated project, originally created by Sysdig. ![Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=flat-square&label=%E2%AD%90)
 - [kube-bench](https://github.com/aquasecurity/kube-bench) - Checker that tests whether a Kubernetes cluster is deployed according to security best practices in the CIS Kubernetes Benchmark. ![Stars](https://img.shields.io/github/stars/aquasecurity/kube-bench?style=flat-square&label=%E2%AD%90)
+- [Kyverno](https://github.com/kyverno/kyverno) - Kubernetes-native policy engine for platform engineering teams that validates, mutates, generates and cleans up resources using admission controls and background scans, and can verify container image signatures. ![Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=flat-square&label=%E2%AD%90)
+- [Open Policy Agent](https://github.com/open-policy-agent/opa) - Open-source, general-purpose policy engine that enables unified, context-aware policy enforcement across the stack. It is a CNCF graduated project. ![Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=flat-square&label=%E2%AD%90)
+- [OpenFGA](https://github.com/openfga/openfga) - High-performance authorization and permission engine inspired by Google Zanzibar, with HTTP and gRPC APIs and optional storage backends including PostgreSQL and MySQL. ![Stars](https://img.shields.io/github/stars/openfga/openfga?style=flat-square&label=%E2%AD%90)
 - [Pacu](https://github.com/RhinoSecurityLabs/pacu) - Amazon Web Services exploitation framework for testing the security of AWS environments. This snapshot last saw a push on 2026-03-24. Use only on accounts you own or have permission to test. ![Stars](https://img.shields.io/github/stars/RhinoSecurityLabs/pacu?style=flat-square&label=%E2%AD%90)
 - [Prowler](https://github.com/prowler-cloud/prowler) - Open-source cloud security tool that automates security and compliance checks across cloud environments. This repository hosts Prowler OSS, the CLI and local server. The README also points to Prowler Cloud. ![Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=flat-square&label=%E2%AD%90)
 - [Tracee](https://github.com/aquasecurity/tracee) - Linux runtime security and forensics tool that uses eBPF. ![Stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=flat-square&label=%E2%AD%90)
@@ -208,13 +213,25 @@ Platforms for collecting, sharing and operationalising threat intelligence, plus
 
 ## AI security
 
-Scanners, red-teaming toolkits, evaluation libraries and guardrail frameworks for LLM and agent applications. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents.
+Scanners, red-teaming toolkits, evaluation libraries, guardrail frameworks, model-file scanners and observability tools for LLM and agent applications. Red-teaming tools in this section are for authorized testing only. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents. General policy engines such as Open Policy Agent, Cedar, OpenFGA and Kyverno are listed under Cloud and container security, and SBOM tools such as Syft are listed under Vulnerability, dependency and secrets scanning.
 
-- [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents. ![Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=flat-square&label=%E2%AD%90)
-- [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation, red-teaming and test-generation library for LLM agents, including a vulnerability scanner and RAG evaluation in giskard-scan. The repository was previously published as giskard-ai/giskard. The README says Giskard v2 remains available but is no longer actively maintained. ![Stars](https://img.shields.io/github/stars/Giskard-AI/giskard-oss?style=flat-square&label=%E2%AD%90)
+- [DeepTeam](https://github.com/confident-ai/deepteam) - Open-source red teaming framework for LLM systems that simulates attacks such as jailbreaking, prompt injection and multi-turn exploitation to uncover vulnerabilities in agents, RAG pipelines and chatbots. The README says the project has moved into the deepeval.red_team module of DeepEval and that this package will be deprecated on 30 January 2027. Use only on systems you own or have permission to test. ![Stars](https://img.shields.io/github/stars/confident-ai/deepteam?style=flat-square&label=%E2%AD%90)
+- [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner. Use only on systems you own or have permission to test. Autonomous security-testing agents such as PentAGI are listed in Awesome Craft Agents. ![Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=flat-square&label=%E2%AD%90)
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation, red-teaming and test-generation library for LLM agents, including a vulnerability scanner and RAG evaluation in giskard-scan. The repository was previously published as giskard-ai/giskard. The README says Giskard v2 remains available but is no longer actively maintained. Use only on systems you own or have permission to test. ![Stars](https://img.shields.io/github/stars/Giskard-AI/giskard-oss?style=flat-square&label=%E2%AD%90)
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Python framework that runs input and output guards in an application to detect, quantify and mitigate specific types of risks, and that can also generate structured data from LLMs. ![Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=flat-square&label=%E2%AD%90)
+- [Langfuse](https://github.com/langfuse/langfuse) - Open-source AI engineering platform for agent evaluations and observability, including tracing, prompt management and cost tracking. It can be self-hosted or used as Langfuse Cloud. The core is MIT-licensed; content under the ee directories uses a separate commercial Enterprise license, so this is an open-core project. ![Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=%E2%AD%90)
+- [LlamaFirewall](https://github.com/meta-llama/PurpleLlama) - Framework in Meta's PurpleLlama repository for detecting and mitigating AI-centric security risks across LLM chat and multi-step agent operations, with scanners for prompt injection, alignment, generated code and custom regex filters. The LlamaFirewall directory is licensed under MIT. The repository root uses the Llama 3.2 Community License, which is not an OSI licence, and Prompt Guard 2 model files in the same tree use the Llama 4 Community License, which is also not an OSI licence. ![Stars](https://img.shields.io/github/stars/meta-llama/PurpleLlama?style=flat-square&label=%E2%AD%90)
+- [Model Signing](https://github.com/sigstore/model-transparency) - Sigstore project, developed with the Open Source Security Foundation, for signing and verifying machine-learning models so a downloaded version can be checked against a trusted identity. The licence file is Apache 2.0. ![Stars](https://img.shields.io/github/stars/sigstore/model-transparency?style=flat-square&label=%E2%AD%90)
+- [ModelAudit](https://github.com/promptfoo/modelaudit) - Static security scanner for AI and ML model files that detects malicious code, potential backdoor indicators and vulnerabilities without loading or executing the model. ![Stars](https://img.shields.io/github/stars/promptfoo/modelaudit?style=flat-square&label=%E2%AD%90)
+- [ModelScan](https://github.com/protectai/modelscan) - Open-source scanner from Protect AI that looks for unsafe code in serialized machine-learning models. It supports H5, Pickle and SavedModel formats used with PyTorch, TensorFlow, Keras, scikit-learn and XGBoost. ![Stars](https://img.shields.io/github/stars/protectai/modelscan?style=flat-square&label=%E2%AD%90)
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Open-source toolkit for adding programmable guardrails to LLM-based conversational applications. The repository was previously published as NVIDIA/NeMo-Guardrails. The licence file is Apache 2.0. ![Stars](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=flat-square&label=%E2%AD%90)
-- [promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing prompts, agents and RAG systems, including red teaming and vulnerability scanning for AI applications, with command-line and CI/CD integration. ![Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=flat-square&label=%E2%AD%90)
-- [PyRIT](https://github.com/microsoft/PyRIT) - Open-source AI red-teaming toolkit from Microsoft for testing generative AI systems with automated scans, adaptive multi-turn attacks and a web UI. The repository was previously published as Azure/PyRIT, which is now archived. ![Stars](https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%AD%90)
+- [OpenTelemetry GenAI conventions](https://github.com/open-telemetry/semantic-conventions-genai) - Semantic conventions for generative AI, including spans, metrics and events for GenAI clients, MCP and provider-specific conventions. The repository extends the core OpenTelemetry Semantic Conventions. ![Stars](https://img.shields.io/github/stars/open-telemetry/semantic-conventions-genai?style=flat-square&label=%E2%AD%90)
+- [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability platform for tracing, evaluation, datasets and prompt experimentation. The README says the software is licensed under the Elastic License 2.0, which is not an OSI licence. Arize also offers a managed Arize AX product. ![Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=flat-square&label=%E2%AD%90)
+- [PickleScan](https://github.com/mmaitre314/picklescan) - Security scanner that detects Python Pickle files performing suspicious actions, such as calling eval. ![Stars](https://img.shields.io/github/stars/mmaitre314/picklescan?style=flat-square&label=%E2%AD%90)
+- [PIGuard](https://github.com/leolee99/PIGuard) - Official implementation of the ACL 2025 paper on a prompt-injection guardrail that aims to reduce over-defense on benign inputs. The repository's last public push was on 4 December 2025. ![Stars](https://img.shields.io/github/stars/leolee99/PIGuard?style=flat-square&label=%E2%AD%90)
+- [Presidio](https://github.com/data-privacy-stack/presidio) - Context-aware PII identification and anonymization SDK for text, images and structured data, with predefined or custom recognizers. The project has moved from microsoft/presidio to a community-governed repository under Data Privacy Stack. The licence is MIT. ![Stars](https://img.shields.io/github/stars/data-privacy-stack/presidio?style=flat-square&label=%E2%AD%90)
+- [promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing prompts, agents and RAG systems, including red teaming and vulnerability scanning for AI applications, with command-line and CI/CD integration. Use only on systems you own or have permission to test. ![Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=flat-square&label=%E2%AD%90)
+- [PyRIT](https://github.com/microsoft/PyRIT) - Open-source AI red-teaming toolkit from Microsoft for testing generative AI systems with automated scans, adaptive multi-turn attacks and a web UI. The repository was previously published as Azure/PyRIT, which is now archived. Use only on systems you own or have permission to test. ![Stars](https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
 
